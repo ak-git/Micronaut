@@ -9,17 +9,18 @@
         <option name="micronaut.processing.incremental" value="true" />
         <option name="micronaut.processing.module" value="mnt" />
         <processorPath useClasspath="false">
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-core-processor/5.2.8/e31cdbe3263776135974bd6ccd7f5c309fd5e95/micronaut-core-processor-5.2.8.jar" />
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut.sourcegen/micronaut-sourcegen-bytecode-writer/2.2.3/a2590e86a47e9e139424c6e0c0c93e394af0335d/micronaut-sourcegen-bytecode-writer-2.2.3.jar" />
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut.sourcegen/micronaut-sourcegen-bytecode-writer-core/2.2.3/fd87ad82dfda3cfb50249410b46b1602cac650ce/micronaut-sourcegen-bytecode-writer-core-2.2.3.jar" />
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut.sourcegen/micronaut-sourcegen-model/2.2.3/8333229969613dd95c5b432ab496db6a36ade247/micronaut-sourcegen-model-2.2.3.jar" />
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-inject-java/5.2.8/952dc5bf18d1769b6bb496cfb8a7d3dc4554ee99/micronaut-inject-java-5.2.8.jar" />
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-aop/5.2.8/a288c469ea2b03b3ba38962bcb5d4344f53b80ce/micronaut-aop-5.2.8.jar" />
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-inject/5.2.8/3f528b68f7c3206cef6dec816211a8a4b2be8296/micronaut-inject-5.2.8.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-core-processor/5.2.25/10a2951bf0a0d8623436b17289def3f2fef283f9/micronaut-core-processor-5.2.25.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut.sourcegen/micronaut-sourcegen-bytecode-writer/2.2.4/a82e6eded108285a85d6781940673a4f05cc9865/micronaut-sourcegen-bytecode-writer-2.2.4.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut.sourcegen/micronaut-sourcegen-bytecode-writer-core/2.2.4/b1a486eed7f8dd7a789c7ce08fc6e222350ef893/micronaut-sourcegen-bytecode-writer-core-2.2.4.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut.sourcegen/micronaut-sourcegen-model/2.2.4/a180962491f9e21faa04427ea022e6095c63e6bf/micronaut-sourcegen-model-2.2.4.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut.sourcegen/micronaut-sourcegen-annotations/2.2.4/2aa4456492794d8798840a22dac2eab2f262d09a/micronaut-sourcegen-annotations-2.2.4.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-inject-java/5.2.25/694941710274e888fda6e398eb4531ba07d3277a/micronaut-inject-java-5.2.25.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-aop/5.2.25/fee9befd05b5b066a62c89d8def6b179f6d5f6ef/micronaut-aop-5.2.25.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-inject/5.2.25/b8452d472df25f00d3f0d41152a615462b22b470/micronaut-inject-5.2.25.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/jakarta.annotation/jakarta.annotation-api/2.1.1/48b9bda22b091b1f48b13af03fe36db3be6e1ae3/jakarta.annotation-api-2.1.1.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.github.javaparser/javaparser-symbol-solver-core/3.28.2/e65361e503ef42874d4622d66c837b77d1445f89/javaparser-symbol-solver-core-3.28.2.jar" />
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-core-reactive/5.2.8/45cc5e90c420e147305573d0718bf413d6406b2e/micronaut-core-reactive-5.2.8.jar" />
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-core/5.2.8/46fe336e456648afbb314363460f5ccf8433032b/micronaut-core-5.2.8.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-core-reactive/5.2.25/43aa7a12996630f9357c70096db8c8808cea180b/micronaut-core-reactive-5.2.25.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.micronaut/micronaut-core/5.2.25/4a2da1f733e9dcdd7d8775ea43ee2c9b2e989c99/micronaut-core-5.2.25.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jspecify/jspecify/1.0.0/7425a601c1c7ec76645a78d22b8c6a627edee507/jspecify-1.0.0.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.reactivestreams/reactive-streams/1.0.4/3864a1320d97d7b045f729a326e1e077661f31b7/reactive-streams-1.0.4.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.18/78a9e7a37cd6360e0b818e86341b24123d28d4df/slf4j-api-2.0.18.jar" />
